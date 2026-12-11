@@ -82,7 +82,7 @@ FAERS (ASCII) → Parquet → nettoyage par table → table `reports` (1 ligne =
 
 ## Bilan de Spark
 
-| ✅ Points forts | ⚠️ Limites mesurées |
+|  Points forts |  Limites mesurées |
 |---|---|
 | Une seule API, de l'ingestion au modèle | Pas plus rapide que pandas sur une seule machine à ce volume (5,2 s contre 4,8 s) |
 | Parquet et lecture des seules colonnes utiles | Débordement sur disque avec 8 Go de RAM pour les arbres (boosting : 495 s contre 4 s pour la régression logistique) |
