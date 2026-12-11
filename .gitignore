@@ -1,0 +1,17 @@
+# Données (trop lourdes, retéléchargées par le notebook)
+raw/
+parquet/
+*.zip
+
+# Artefacts MLflow et modèles entraînés
+mlruns/
+mlflow.db
+models/
+
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
